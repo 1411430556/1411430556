@@ -5,7 +5,7 @@
 
 [![Bilibili](https://img.shields.io/badge/Bilibili-就爱白丝袜-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/44113085)
 
-![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,vue,git,nodejs,npm,vite,vscode,webstorm,windicss,windows,github,instagram&theme=light)
+![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,vue,git,nodejs,npm,vite,vscode,windows,dart,flutter,github,instagram&theme=light)
 
 </div>
 
