@@ -42,8 +42,15 @@ cards:
       - "Focusing on *Vue / Nuxt*"
       - "console.log('Hello, World!')"
       - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
+      - "Meat lover, meet you, thank you!"
     facts:
-      Stack: "JavaScript · TypeScript · Vue · Nuxt · Flutter"
+      Stack: "Dart · TypeScript · Vue · Nuxt · Flutter"
       Bilibili: "就爱白丝袜"
   repos:
     title: Top repos
