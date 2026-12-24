@@ -35,36 +35,36 @@
 
 <!-- github-cool-readme 卡片，由 .github/workflows/cool-readme.yml 生成到 cards 分支 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-light.svg" width="400" alt="About">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-light.svg?v=2" width="400" alt="About">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-light.svg" width="400" alt="GitHub stats">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-light.svg?v=2" width="400" alt="GitHub stats">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-light.svg" width="400" alt="Most used languages">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-light.svg?v=2" width="400" alt="Most used languages">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-light.svg?v=2" width="400" alt="Notable contributions">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-light.svg?v=2" width="400" alt="Weekly rhythm">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-light.svg" width="400" alt="Streaks">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-light.svg?v=2" width="400" alt="Streaks">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-light.svg" width="400" alt="Top repos">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-light.svg?v=2" width="400" alt="Top repos">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-dark.svg">
-  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-light.svg" width="400" alt="Most downloaded">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-light.svg?v=2" width="400" alt="Most downloaded">
 </picture>
 
 </div>
