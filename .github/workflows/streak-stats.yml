@@ -19,7 +19,7 @@ jobs:
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           # 完全对应你给出的配置参数
-          options: user=${{ github.repository_owner }}&theme=radical&mode=weekly&hide_border=false&locale=zh_Hans&timezone=Asia/Shanghai
+          options: user=${{ github.repository_owner }}&theme=sunset-gradient&disable_animations=true&locale=zh_Hans&timezone=Asia%2FShanghai&mode=weekly&card_width=560
           path: profile/streak.svg
 
       - name: Commit streak stats
