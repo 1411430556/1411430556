@@ -50,7 +50,7 @@ cards:
       - "Thanks for stopping by!"
     facts:
       Stack: "Dart · TypeScript · Vue · Nuxt · Flutter"
-      Bilibili: "*就爱白丝袜*"
+      Bilibili: "就爱白丝袜"
       Editor: "Trae IDE"
   repos:
     title: Top repos
