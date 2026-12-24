@@ -12,10 +12,34 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: pedrocatalao/github-cool-readme@v1
+      - uses: actions/setup-node@v5
         with:
-          token: ${{ secrets.CARDS_TOKEN }}
-          output: ${{ runner.temp }}/cards
+          node-version: 24
+      # 官方 action 遇到个别 PR 节点返回 INTERNAL 错误时会整体失败（有部分数据也不继续）。
+      # 这里克隆官方 v1.12.0 源码并打一个最小补丁：有部分数据时把 INTERNAL 错误降级为警告，跳过该节点继续生成。
+      - name: Prepare github-cool-readme with tolerant error handling
+        run: |
+          git clone --quiet --depth 1 --branch v1.12.0 https://github.com/pedrocatalao/github-cool-readme.git "$RUNNER_TEMP/cool-readme"
+          cd "$RUNNER_TEMP/cool-readme"
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('src/github.ts')
+          s = p.read_text()
+          old = "const fatal = body.errors.filter((e) => e.type !== 'FORBIDDEN' && e.type !== 'NOT_FOUND');"
+          new = "const fatal = body.errors.filter((e) => e.type !== 'FORBIDDEN' && e.type !== 'NOT_FOUND' && !(e.type === 'INTERNAL' && body.data));"
+          assert old in s, 'patch target not found'
+          p.write_text(s.replace(old, new))
+          PY
+          npm ci --omit=dev --no-audit --no-fund
+      - name: Generate cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.CARDS_TOKEN }}
+          CONFIG: cool-readme.yml
+          OUTPUT: ${{ runner.temp }}/cards
+        run: |
+          args=(--out "$OUTPUT")
+          if [ -f "$CONFIG" ]; then args+=(--config "$CONFIG"); fi
+          node "$RUNNER_TEMP/cool-readme/src/cli.ts" "${args[@]}"
       # The cards live on their own branch, as a single commit replaced on each change, so they
       # don't add to the history of your main branch.
       - name: Publish the cards on the cards branch
