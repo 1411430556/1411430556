@@ -2,7 +2,7 @@
 name: Update README cards
 on:
   schedule:
-    - cron: '39 */2 * * *'   # every 2 hours
+    - cron: '39 */3 * * *'   # every 3 hours
   workflow_dispatch:
 permissions:
   contents: write

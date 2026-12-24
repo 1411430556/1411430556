@@ -50,6 +50,22 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-dark.svg">
   <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/about-light.svg" width="400" alt="About">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/repos-light.svg" width="400" alt="Top repos">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/downloads-light.svg" width="400" alt="Most downloaded">
+</picture>
 
 </div>
 

@@ -2,7 +2,7 @@
 user: '1411430556'
 
 # 卡片及 README 中的顺序；可选：summary, languages, contributions, weekly, streaks, about, repos, downloads
-show: [summary, languages, contributions, weekly]
+show: [summary, languages, contributions, weekly, streaks, about, repos, downloads]
 
 count:
   private: true           # 是否统计私有仓库
@@ -33,3 +33,23 @@ cards:
     hide: []              # 需要排除的 PR
   weekly:
     title: Weekly rhythm
+  streaks:
+    title: Streaks
+  about:
+    title: About
+    headline: "Hi, I'm *1411430556*"
+    lines:
+      - "Focusing on *Vue / Nuxt*"
+      - "console.log('Hello, World!')"
+      - "Meat lover, meet you, thank you!"
+    facts:
+      Stack: "JavaScript · TypeScript · Vue · Nuxt · Flutter"
+      Bilibili: "就爱白丝袜"
+  repos:
+    title: Top repos
+    count: 6              # 最多 6 个
+    hide: []              # 需要排除的仓库："repo" 或 "owner/repo"
+  downloads:
+    title: Most downloaded
+    count: 6              # 最多 6 个
+    hide: []              # 需要排除的仓库："repo" 或 "owner/repo"
