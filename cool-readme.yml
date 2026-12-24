@@ -40,18 +40,18 @@ cards:
     headline: "Hi, I'm *1411430556*"
     lines:
       - "Focusing on *Vue / Nuxt*"
-      - "console.log('Hello, World!')"
       - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
-      - "Meat lover, meet you, thank you!"
+      - "Building with *Vue 3 + Vite*"
+      - "Exploring *Dart & Flutter*"
+      - "TypeScript everywhere"
+      - "Node.js & open source lover"
+      - "Coffee first, code second"
+      - "Always learning something new"
+      - "Thanks for stopping by!"
     facts:
       Stack: "Dart · TypeScript · Vue · Nuxt · Flutter"
-      Bilibili: "就爱白丝袜"
+      Bilibili: "*就爱白丝袜*"
+      Editor: "Trae IDE"
   repos:
     title: Top repos
     count: 6              # 最多 6 个
