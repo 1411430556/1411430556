@@ -13,7 +13,7 @@ look:
   style: classic          # classic / oled / dotmatrix / floating
   color: github           # github / amber / green / purple / cyan / red / blue / cyber / pink
   animations: true        # false 则输出静态卡片
-  background: none        # none 为透明，或填不带 # 的颜色值，如 030506
+  background: 0d1117      # 固定深色面板，明暗主题下都清晰；none 为透明，或填不带 # 的颜色值，如 030506
   border: false           # 仅 classic 风格生效：细边框
 
 cards:
