@@ -1,5 +1,5 @@
 # github-cool-readme 配置，字段说明见 https://github.com/pedrocatalao/github-cool-readme
-user: 1411430556
+user: '1411430556'
 
 # 卡片及 README 中的顺序；可选：summary, languages, contributions, weekly, streaks, about, repos, downloads
 show: [summary, languages, contributions, weekly]
