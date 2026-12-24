@@ -32,6 +32,28 @@
 </div>
 
 <div align="center">
+
+<!-- github-cool-readme 卡片，由 .github/workflows/cool-readme.yml 生成到 cards 分支 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/1411430556/1411430556/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+
+</div>
+
+<div align="center">
 	
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=1411430556&theme=gruvbox&column=-1&no-frame=true&no-bg=true)
 <br>

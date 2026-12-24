@@ -1,0 +1,35 @@
+# github-cool-readme 配置，字段说明见 https://github.com/pedrocatalao/github-cool-readme
+user: 1411430556
+
+# 卡片及 README 中的顺序；可选：summary, languages, contributions, weekly, streaks, about, repos, downloads
+show: [summary, languages, contributions, weekly]
+
+count:
+  private: true           # 是否统计私有仓库
+  orgs: true              # 是否统计所属组织的仓库
+  retroactive: false      # 补算历史邮箱提交（较慢）
+
+look:
+  style: classic          # classic / oled / dotmatrix / floating
+  color: github           # github / amber / green / purple / cyan / red / blue / cyber / pink
+  animations: true        # false 则输出静态卡片
+  background: none        # none 为透明，或填不带 # 的颜色值，如 030506
+  border: false           # 仅 classic 风格生效：细边框
+
+cards:
+  summary:
+    title: null           # 标题行小字
+    ring: percent         # percent：活跃天数占比；github：显示 GitHub logo
+  languages:
+    title: Most used languages
+    count: 6              # 最多 6（含 Other）
+    hide: []              # 需要排除的语言名
+    other: true           # 其余语言合并为 Other；false 则展示的语言共占 100%
+  contributions:
+    title: Notable contributions
+    count: 6              # 一屏展示 3 个，其余循环滚动
+    open: true            # 是否计入未合并的 open PR
+    pin: []               # 优先展示的 PR；未合并即关闭的不计入
+    hide: []              # 需要排除的 PR
+  weekly:
+    title: Weekly rhythm

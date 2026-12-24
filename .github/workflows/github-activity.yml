@@ -1,7 +1,7 @@
 name: Update GitHub Activity
 on:
   schedule:
-    - cron: "0 */3 * * *" # 每天 UTC 0 点自动更新
+    - cron: "0 */3 * * *" # 每3小时（UTC时间）整点自动更新
   push:
     paths:
       - ".github/workflows/github-activity.yml" # 修改此文件时自动触发
