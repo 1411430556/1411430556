@@ -43,6 +43,7 @@ jobs:
       # The cards live on their own branch, as a single commit replaced on each change, so they
       # don't add to the history of your main branch.
       - name: Publish the cards on the cards branch
+        id: publish
         run: |
           # With "cards: []" in cool-readme.yml the cards are off, and there's nothing to publish.
           if ! ls "$RUNNER_TEMP"/cards/*.svg >/dev/null 2>&1; then echo "No cards: they're off"; exit 0; fi
@@ -55,6 +56,19 @@ jobs:
           git commit --quiet -m 'Update README cards'
           if git rev-parse --quiet --verify origin/cards >/dev/null && git diff --quiet origin/cards HEAD; then
             echo "No changes"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git push --force origin cards
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      # README 通过 jsDelivr 引用 cards 分支，推送后主动刷新缓存，避免继续展示旧卡片
+      - name: Purge jsDelivr cache
+        if: steps.publish.outputs.pushed == 'true'
+        run: |
+          curl -fsS "https://purge.jsdelivr.net/gh/1411430556/1411430556@cards/" || true
+          sleep 1
+          for f in "$RUNNER_TEMP"/cards/*.svg; do
+            name=$(basename "$f")
+            curl -fsS "https://purge.jsdelivr.net/gh/1411430556/1411430556@cards/$name" || true
+            sleep 1
+          done
