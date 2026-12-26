@@ -85,9 +85,9 @@
 ### :zap: 近期活动
 	
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#227](https://github.com/DDDMUC/dsh-free-search/pull/227) in [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
-2. 💪 Opened PR [#227](https://github.com/DDDMUC/dsh-free-search/pull/227) in [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
-3. 🗣 Commented on [#129](https://github.com/dingminhua/dsh-connect-trae/issues/129#issuecomment-7668030349) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
-4. ❗ Opened issue [#129](https://github.com/dingminhua/dsh-connect-trae/issues/129) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
-5. 🎉 Merged PR [#127](https://github.com/dingminhua/dsh-connect-trae/pull/127) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
+1. 🗣 Commented on [#150](https://github.com/dingminhua/dsh-connect-trae/issues/150#issuecomment-8087046634) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
+2. 🎉 Merged PR [#227](https://github.com/DDDMUC/dsh-free-search/pull/227) in [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
+3. 💪 Opened PR [#227](https://github.com/DDDMUC/dsh-free-search/pull/227) in [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
+4. 🗣 Commented on [#129](https://github.com/dingminhua/dsh-connect-trae/issues/129#issuecomment-7668030349) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
+5. ❗ Opened issue [#129](https://github.com/dingminhua/dsh-connect-trae/issues/129) in [dingminhua/dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae)
 <!--END_SECTION:activity-->
