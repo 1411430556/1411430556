@@ -15,8 +15,10 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-      # 官方 action 遇到个别 PR 节点返回 INTERNAL 错误时会整体失败（有部分数据也不继续）。
-      # 这里克隆官方 v1.12.0 源码并打一个最小补丁：有部分数据时把 INTERNAL 错误降级为警告，跳过该节点继续生成。
+      # 官方 action 有两类问题会让整次运行失败：
+      # 1) 个别 PR 节点返回 INTERNAL 错误（有部分数据也不继续）：有部分数据时降级为警告，跳过该节点继续生成。
+      # 2) GitHub 返回 2xx 但响应体为空/被截断时，res.json() 抛错且不会重试：改为按瞬时错误重试。
+      # 这里克隆官方 v1.12.0 源码并打最小补丁。
       - name: Prepare github-cool-readme with tolerant error handling
         run: |
           git clone --quiet --depth 1 --branch v1.12.0 https://github.com/pedrocatalao/github-cool-readme.git "$RUNNER_TEMP/cool-readme"
@@ -28,6 +30,19 @@ jobs:
           old = "const fatal = body.errors.filter((e) => e.type !== 'FORBIDDEN' && e.type !== 'NOT_FOUND');"
           new = "const fatal = body.errors.filter((e) => e.type !== 'FORBIDDEN' && e.type !== 'NOT_FOUND' && !(e.type === 'INTERNAL' && body.data));"
           assert old in s, 'patch target not found'
+          s = s.replace(old, new)
+          old = "      return { res, json: await res.json() };"
+          new = "\n".join([
+              "      try {",
+              "        return { res, json: JSON.parse(await res.text()) };",
+              "      } catch {",
+              "        // 2xx 但响应体为空或被截断时按瞬时错误重试，避免整次运行失败",
+              "        if (last) throw new GitHubError('GitHub returned an empty or truncated response');",
+              "        await pause(2000 * attempt, 'returned an empty or truncated response');",
+              "        continue;",
+              "      }",
+          ])
+          assert old in s, 'patch target not found (json parse)'
           p.write_text(s.replace(old, new))
           PY
           npm ci --omit=dev --no-audit --no-fund
