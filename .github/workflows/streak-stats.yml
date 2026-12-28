@@ -1,31 +1,40 @@
+# 作用：生成 GitHub 连续贡献统计卡片
+# 触发：每天 UTC 03:17 + 修改本文件时 + 手动触发
+# 产物：提交到 main 分支的 profile/streak.svg
 name: Update streak stats
+
 on:
   schedule:
-    - cron: "0 3 * * *" # 每天 UTC 03:00 自动更新
+    - cron: '17 3 * * *' # 每天 UTC 03:17 自动更新（与其他工作流错峰）
   push:
     paths:
-      - ".github/workflows/streak-stats.yml" # 修改此文件时自动触发
-  workflow_dispatch: # 支持手动从 Actions 页面触发运行
+      - '.github/workflows/streak-stats.yml' # 修改此文件时自动触发
+  workflow_dispatch: # 支持从 Actions 页面手动触发
+
+concurrency:
+  group: write-main
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate streak stats
+      - name: 生成 streak 统计卡片
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          # 完全对应你给出的配置参数
-          options: user=${{ github.repository_owner }}&theme=sunset-gradient&disable_animations=true&locale=zh_Hans&timezone=Asia%2FShanghai&mode=weekly&card_width=560
+          options: 'user=${{ github.repository_owner }}&theme=sunset-gradient&disable_animations=true&locale=zh_Hans&timezone=Asia%2FShanghai&mode=weekly&card_width=560'
           path: profile/streak.svg
 
-      - name: Commit streak stats
+      - name: 提交 streak 统计结果
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add profile/streak.svg
           git commit -m "Update streak stats" || exit 0
+          git pull --rebase origin main
           git push

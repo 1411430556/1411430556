@@ -1,22 +1,30 @@
-name: GitHub-Profile-Summary-Cards
+# 作用：生成 GitHub Profile Summary Cards 并提交到仓库
+# 触发：每天 UTC 18:00 + 新建分支/标签时 + 手动触发
+# 产物：提交到 main 分支的 profile-summary-card-output/
+name: Update profile summary cards
 
 on:
   create:
-  schedule: # execute every 24 hours
-    - cron: "* */12 * * *"
+  schedule: # 每天 UTC 18:00（北京时间 02:00）自动更新
+    - cron: '0 18 * * *'
   workflow_dispatch:
+
+concurrency:
+  group: write-main
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     name: generate-github-cards
+    timeout-minutes: 10
     permissions:
       contents: write
 
     steps:
-    - uses: actions/checkout@v2
-    - uses: vn7n24fzkq/github-profile-summary-cards@release
-      env:
-        GITHUB_TOKEN: ${{ secrets.SUMMARY_CARD_TOKEN }}
-      with:
-        USERNAME: ${{ github.repository_owner }}
+      - uses: actions/checkout@v7
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_CARD_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
