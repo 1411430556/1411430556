@@ -1,7 +1,7 @@
 # 作用：更新 README.md 中的「近期活动」区块（activity 自动维护区）
 # 触发：每 3 小时（UTC 第 7 分钟）+ 修改本文件时 + 手动触发
 # 产物：直接提交到 main 分支的 README.md
-name: Update GitHub activity
+name: 更新 GitHub 近期活动
 
 on:
   schedule:

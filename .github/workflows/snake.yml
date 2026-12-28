@@ -1,7 +1,7 @@
 # 作用：生成 GitHub 贡献统计贪吃蛇动画 SVG
 # 触发：每天 UTC 00:00 + main 分支推送时 + 手动触发
 # 产物：推送 SVG 到 output 分支
-name: Update contribution snake
+name: 更新贡献贪吃蛇动画
 
 on:
   schedule:

@@ -1,7 +1,7 @@
 # 作用：生成 GitHub 连续贡献统计卡片
 # 触发：每天 UTC 03:17 + 修改本文件时 + 手动触发
 # 产物：提交到 main 分支的 profile/streak.svg
-name: Update streak stats
+name: 更新连续贡献统计
 
 on:
   schedule:
